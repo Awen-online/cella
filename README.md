@@ -15,12 +15,12 @@ It runs standalone (no WordPress required), so any Constitutional Committee or c
 
 ## What it does
 
-- **Ingest governance actions** , pull and present on-chain governance actions for review.
-- **Constitutionality review** , connect to large language models and other tooling to assess whether a governance action aligns with the Cardano Constitution.
-- **Deliberation** , structured discussion among committee / consortium members.
-- **Internal voting** , members vote internally to settle the committee's position.
-- **Rationale** , author the committee's final, citable rationale for its vote as a [CIP-136](https://github.com/cardano-foundation/CIPs/tree/master/CIP-0136) document, with the real on-chain anchor hash.
-- **On-chain submission** , package the vote and rationale and submit them on-chain.
+- **Ingest governance actions**: pull and present on-chain governance actions for review.
+- **Constitutionality review**: connect to large language models and other tooling to assess whether a governance action aligns with the Cardano Constitution.
+- **Deliberation**: structured discussion among committee / consortium members.
+- **Internal voting**: members vote internally to settle the committee's position.
+- **Rationale**: author the committee's final, citable rationale for its vote as a [CIP-136](https://github.com/cardano-foundation/CIPs/tree/master/CIP-0136) document, with the real on-chain anchor hash.
+- **On-chain submission**: package the vote and rationale and submit them on-chain.
 
 ## The rationale is a real artifact
 
